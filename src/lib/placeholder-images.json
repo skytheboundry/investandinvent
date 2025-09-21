@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "landing-hero",
+      "description": "Hero image for the landing page showing professionals collaborating.",
+      "imageUrl": "https://picsum.photos/seed/hero/1200/800",
+      "imageHint": "business collaboration"
+    },
+    {
+      "id": "feature-profile",
+      "description": "Image for the profile creation feature.",
+      "imageUrl": "https://picsum.photos/seed/feat1/600/400",
+      "imageHint": "professional profile"
+    },
+    {
+      "id": "feature-search",
+      "description": "Image for the search and filtering feature.",
+      "imageUrl": "https://picsum.photos/seed/feat2/600/400",
+      "imageHint": "data search"
+    },
+    {
+      "id": "feature-match",
+      "description": "Image for the AI matching feature.",
+      "imageUrl": "https://picsum.photos/seed/feat3/600/400",
+      "imageHint": "network connection"
+    },
+    {
+      "id": "proj1",
+      "description": "Project image for ConnectSphere",
+      "imageUrl": "https://picsum.photos/seed/proj1/600/400",
+      "imageHint": "social network"
+    },
+    {
+      "id": "proj2",
+      "description": "Project image for TerraHome Essentials",
+      "imageUrl": "https://picsum.photos/seed/proj2/600/400",
+      "imageHint": "eco products"
+    },
+    {
+      "id": "user1",
+      "description": "Avatar for Alice Johnson",
+      "imageUrl": "https://picsum.photos/seed/user1/200/200",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "user2",
+      "description": "Avatar for Bob Williams",
+      "imageUrl": "https://picsum.photos/seed/user2/200/200",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "user3",
+      "description": "Avatar for Charlie Brown",
+      "imageUrl": "https://picsum.photos/seed/user3/200/200",
+      "imageHint": "male professional"
+    },
+    {
+      "id": "user4",
+      "description": "Avatar for Diana Prince",
+      "imageUrl": "https://picsum.photos/seed/user4/200/200",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user5",
+      "description": "Avatar for Ethan Hunt",
+      "imageUrl": "https://picsum.photos/seed/user5/200/200",
+      "imageHint": "man portrait"
+    },
+     {
+      "id": "user-avatar",
+      "description": "Generic user avatar for logged in user",
+      "imageUrl": "https://picsum.photos/seed/user-avatar/200/200",
+      "imageHint": "person"
+    }
+  ]
 }
